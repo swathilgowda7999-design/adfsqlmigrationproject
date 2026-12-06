@@ -19,7 +19,7 @@
 					"source": {
 						"type": "SqlServerSource",
 						"sqlReaderQuery": {
-							"value": "SELECT TableSchema, TableName, WatermarkColumn,LastLoadValue FROM dbo ADF_Watermark_Table;",
+							"value": "SELECT\n    TableSchema,\n    TableName,\n    WatermarkColumn,\n    LastLoadValue\nFROM dbo.ADF_Watermark_Table;",
 							"type": "Expression"
 						},
 						"queryTimeout": "02:00:00",
@@ -49,6 +49,7 @@
 						"value": "@activity('LKUP_SQLTABLE_WATERMARK_DW').output.value",
 						"type": "Expression"
 					},
+					"isSequential": false,
 					"activities": [
 						{
 							"name": "Execute Pipeline1",
