@@ -1,0 +1,54 @@
+{
+	"$schema": "https://schema.management.azure.com/schemas/2015-01-01/deploymentParameters.json#",
+	"contentVersion": "1.0.0.0",
+	"parameters": {
+		"factoryName": {
+			"value": "adfdevattmigrationproj01"
+		},
+		"LS_SQLSERVER_DB_password": {
+			"value": ""
+		},
+		"LS_LOOKUP_MAX_VALUE_password": {
+			"value": ""
+		},
+		"LS_SQLSERVER_TABLELKUP_password": {
+			"value": ""
+		},
+		"LS_SQLSERVER_TO_PARQUET_accountKey": {
+			"value": ""
+		},
+		"LS_SQLSERVER_DB_properties_typeProperties_server": {
+			"value": "localhost\\SQLEXPRESS"
+		},
+		"LS_SQLSERVER_DB_properties_typeProperties_database": {
+			"value": "sqlmigration"
+		},
+		"LS_SQLSERVER_DB_properties_typeProperties_userName": {
+			"value": "SwathiSQL"
+		},
+		"integrationRuntime1_properties_typeProperties_linkedInfo_resourceId": {
+			"value": "/subscriptions/e2475d22-792c-4c2a-87d8-555035f38b8d/resourcegroups/rg_devenv_attproject1/providers/Microsoft.DataFactory/factories/adfdevattproject01/integrationruntimes/integrationRuntime1"
+		},
+		"LS_LOOKUP_MAX_VALUE_properties_typeProperties_server": {
+			"value": "localhost\\SQLEXPRESS"
+		},
+		"LS_LOOKUP_MAX_VALUE_properties_typeProperties_database": {
+			"value": "sqlmigration"
+		},
+		"LS_LOOKUP_MAX_VALUE_properties_typeProperties_userName": {
+			"value": "SwathiSQL"
+		},
+		"LS_SQLSERVER_TABLELKUP_properties_typeProperties_server": {
+			"value": "localhost\\SQLEXPRESS"
+		},
+		"LS_SQLSERVER_TABLELKUP_properties_typeProperties_database": {
+			"value": "sqlmigration"
+		},
+		"LS_SQLSERVER_TABLELKUP_properties_typeProperties_userName": {
+			"value": "SwathiSQL"
+		},
+		"LS_SQLSERVER_TO_PARQUET_properties_typeProperties_url": {
+			"value": "https://adlsdevsqlmigration01.dfs.core.windows.net/"
+		}
+	}
+}
