@@ -7,13 +7,13 @@
 			"metadata": "Data Factory name",
 			"defaultValue": "adfdevattmigrationproj01"
 		},
-		"LS_SQLSERVER_DB_password": {
-			"type": "secureString",
-			"metadata": "Secure string for 'password' of 'LS_SQLSERVER_DB'"
-		},
 		"LS_LOOKUP_MAX_VALUE_password": {
 			"type": "secureString",
 			"metadata": "Secure string for 'password' of 'LS_LOOKUP_MAX_VALUE'"
+		},
+		"LS_SQLSERVER_DB_password": {
+			"type": "secureString",
+			"metadata": "Secure string for 'password' of 'LS_SQLSERVER_DB'"
 		},
 		"LS_SQLSERVER_TABLELKUP_password": {
 			"type": "secureString",
@@ -22,22 +22,6 @@
 		"LS_SQLSERVER_TO_PARQUET_accountKey": {
 			"type": "secureString",
 			"metadata": "Secure string for 'accountKey' of 'LS_SQLSERVER_TO_PARQUET'"
-		},
-		"LS_SQLSERVER_DB_properties_typeProperties_server": {
-			"type": "string",
-			"defaultValue": "localhost\\SQLEXPRESS"
-		},
-		"LS_SQLSERVER_DB_properties_typeProperties_database": {
-			"type": "string",
-			"defaultValue": "sqlmigration"
-		},
-		"LS_SQLSERVER_DB_properties_typeProperties_userName": {
-			"type": "string",
-			"defaultValue": "SwathiSQL"
-		},
-		"integrationRuntime1_properties_typeProperties_linkedInfo_resourceId": {
-			"type": "string",
-			"defaultValue": "/subscriptions/e2475d22-792c-4c2a-87d8-555035f38b8d/resourcegroups/rg_devenv_attproject1/providers/Microsoft.DataFactory/factories/adfdevattproject01/integrationruntimes/integrationRuntime1"
 		},
 		"LS_LOOKUP_MAX_VALUE_properties_typeProperties_server": {
 			"type": "string",
@@ -48,6 +32,18 @@
 			"defaultValue": "sqlmigration"
 		},
 		"LS_LOOKUP_MAX_VALUE_properties_typeProperties_userName": {
+			"type": "string",
+			"defaultValue": "SwathiSQL"
+		},
+		"LS_SQLSERVER_DB_properties_typeProperties_server": {
+			"type": "string",
+			"defaultValue": "localhost\\SQLEXPRESS"
+		},
+		"LS_SQLSERVER_DB_properties_typeProperties_database": {
+			"type": "string",
+			"defaultValue": "sqlmigration"
+		},
+		"LS_SQLSERVER_DB_properties_typeProperties_userName": {
 			"type": "string",
 			"defaultValue": "SwathiSQL"
 		},
@@ -66,6 +62,10 @@
 		"LS_SQLSERVER_TO_PARQUET_properties_typeProperties_url": {
 			"type": "string",
 			"defaultValue": "https://adlsdevsqlmigration01.dfs.core.windows.net/"
+		},
+		"integrationRuntime1_properties_typeProperties_linkedInfo_resourceId": {
+			"type": "string",
+			"defaultValue": "/subscriptions/e2475d22-792c-4c2a-87d8-555035f38b8d/resourcegroups/rg_devenv_attproject1/providers/Microsoft.DataFactory/factories/adfdevattproject01/integrationruntimes/integrationRuntime1"
 		},
 		"containerUri": {
 			"type": "string",
@@ -97,29 +97,20 @@
 					"LS_SQLSERVER_TO_PARQUET_accountKey": {
 						"value": "[parameters('LS_SQLSERVER_TO_PARQUET_accountKey')]"
 					},
-					"LS_SQLSERVER_DB_password": {
-						"value": "[parameters('LS_SQLSERVER_DB_password')]"
-					},
 					"LS_LOOKUP_MAX_VALUE_password": {
 						"value": "[parameters('LS_LOOKUP_MAX_VALUE_password')]"
+					},
+					"LS_SQLSERVER_DB_password": {
+						"value": "[parameters('LS_SQLSERVER_DB_password')]"
 					},
 					"LS_SQLSERVER_TABLELKUP_password": {
 						"value": "[parameters('LS_SQLSERVER_TABLELKUP_password')]"
 					},
-					"integrationRuntime1_properties_typeProperties_linkedInfo_resourceId": {
-						"value": "[parameters('integrationRuntime1_properties_typeProperties_linkedInfo_resourceId')]"
-					},
 					"LS_SQLSERVER_TO_PARQUET_properties_typeProperties_url": {
 						"value": "[parameters('LS_SQLSERVER_TO_PARQUET_properties_typeProperties_url')]"
 					},
-					"LS_SQLSERVER_DB_properties_typeProperties_server": {
-						"value": "[parameters('LS_SQLSERVER_DB_properties_typeProperties_server')]"
-					},
-					"LS_SQLSERVER_DB_properties_typeProperties_database": {
-						"value": "[parameters('LS_SQLSERVER_DB_properties_typeProperties_database')]"
-					},
-					"LS_SQLSERVER_DB_properties_typeProperties_userName": {
-						"value": "[parameters('LS_SQLSERVER_DB_properties_typeProperties_userName')]"
+					"integrationRuntime1_properties_typeProperties_linkedInfo_resourceId": {
+						"value": "[parameters('integrationRuntime1_properties_typeProperties_linkedInfo_resourceId')]"
 					},
 					"LS_LOOKUP_MAX_VALUE_properties_typeProperties_server": {
 						"value": "[parameters('LS_LOOKUP_MAX_VALUE_properties_typeProperties_server')]"
@@ -129,6 +120,15 @@
 					},
 					"LS_LOOKUP_MAX_VALUE_properties_typeProperties_userName": {
 						"value": "[parameters('LS_LOOKUP_MAX_VALUE_properties_typeProperties_userName')]"
+					},
+					"LS_SQLSERVER_DB_properties_typeProperties_server": {
+						"value": "[parameters('LS_SQLSERVER_DB_properties_typeProperties_server')]"
+					},
+					"LS_SQLSERVER_DB_properties_typeProperties_database": {
+						"value": "[parameters('LS_SQLSERVER_DB_properties_typeProperties_database')]"
+					},
+					"LS_SQLSERVER_DB_properties_typeProperties_userName": {
+						"value": "[parameters('LS_SQLSERVER_DB_properties_typeProperties_userName')]"
 					},
 					"LS_SQLSERVER_TABLELKUP_properties_typeProperties_server": {
 						"value": "[parameters('LS_SQLSERVER_TABLELKUP_properties_typeProperties_server')]"
