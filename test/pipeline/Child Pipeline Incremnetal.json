@@ -105,8 +105,14 @@
 									"referenceName": "DS_LKUP_MAX_VALUE",
 									"type": "DatasetReference",
 									"parameters": {
-										"Schema_name": "dbo",
-										"Table_Name": "DimCustomer'"
+										"Schema_name": {
+											"value": "@pipeline().parameters.TableSchema",
+											"type": "Expression"
+										},
+										"Table_Name": {
+											"value": "@pipeline().parameters.TableSchema",
+											"type": "Expression"
+										}
 									}
 								}
 							],
